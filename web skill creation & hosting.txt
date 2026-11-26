@@ -1,0 +1,64 @@
+HOSTING THE PORTFOLIO ON NETLIFY (netlify.app)
+
+Build command:      npm run build
+Publish directory:  dist
+Base directory:     leave empty (the app is at the repo root)
+
+
+OPTION A: DRAG AND DROP (NO GIT)
+
+1. Open a terminal in the land_page folder and run:
+     npm.cmd install
+     npm.cmd run build
+   This creates the dist/ folder.
+2. Sign in at https://app.netlify.com
+3. Go to "Add new site", then "Deploy manually".
+4. Drag the dist folder onto the upload area.
+5. After a few seconds the site is live at a random
+   https://<name>.netlify.app address.
+
+To update later, rebuild and drag in the new dist folder.
+
+
+OPTION B: GIT DEPLOY (RECOMMENDED, AUTO REDEPLOYS ON PUSH)
+
+1. Push land_page to a GitHub repository. Make sure node_modules/ and dist/
+   are not committed (they are already in .gitignore).
+2. In Netlify, choose "Add new site", then "Import an existing project",
+   and connect GitHub.
+3. Select the repository.
+4. Set these build settings:
+     Build command:      npm run build
+     Publish directory:  dist
+     Base directory:     (empty)
+5. Click "Deploy site".
+6. Every git push to the main branch now redeploys automatically.
+
+
+SET THE SITE NAME
+
+1. Open "Site configuration", then "Change site name".
+2. Enter a name, for example chetanmahawar. The site becomes
+   https://chetanmahawar.netlify.app
+3. The og:image and og:url tags in index.html already point to
+   https://chetanmahawar.netlify.app/
+   If you choose a different name, update both URLs and redeploy.
+   If you replace your current site at that name, it will be overwritten.
+
+
+AFTER DEPLOYING
+
+- Open /health.json. It should return {"status":"ok"}.
+- Open a bad URL such as /nope. Netlify should serve the branded
+  public/404.html page.
+- Test the mobile menu and the email and phone links.
+- Paste the URL into a link preview tool such as LinkedIn Post Inspector
+  to confirm the share image appears.
+
+
+NOTES
+
+- This is a single page app with anchor links, so no redirect rules are needed.
+- If Netlify picks the wrong Node version and the build fails, set
+  NODE_VERSION to 20 under "Site configuration", then "Environment variables".
+- No environment variables are needed, because the app reads none.

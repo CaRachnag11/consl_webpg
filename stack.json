@@ -1,0 +1,14 @@
+{
+  "registryVersion": "2026.10.6",
+  "preset": null,
+  "agents": [
+    "claude-code"
+  ],
+  "choices": {
+    "appType": "frontend-only",
+    "frontend": "vite-react",
+    "frontendRuntime": "node",
+    "layout": "single-src"
+  },
+  "notes": ""
+}

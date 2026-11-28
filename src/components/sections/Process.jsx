@@ -30,7 +30,7 @@ export function Testimonials() {
       <div className="container">
         <Reveal className="section-head">
           <p className="eyebrow caption-1">Clients</p>
-          <h2 id="clients-title" className="heading-2">What clients say after filing season</h2>
+          <h2 id="clients-title" className="heading-2">What clients say after consulting service</h2>
         </Reveal>
         <div className="grid-3">
           {testimonials.map((t, i) => (

@@ -3,16 +3,19 @@
 // only the firm can supply (stats, testimonials, registration numbers).
 
 export const firm = {
-  name: 'Mehra & Associates',
-  shortName: 'M&A',
-  practitioner: 'CA Rohan Mehra',
+  name: 'Rachna Gupta & Associates',
+  shortName: 'R&A',
+  practitioner: 'CA Rachna Gupta',
   credential: 'Chartered Accountant, Member of ICAI',
   membershipNo: '{{ICAI membership no.}}',
   frn: '{{Firm registration no.}}',
-  city: 'Pune',
-  address: '{{Office address, City, PIN}}',
+  city: 'Delhi',
+  address: 'New Delhi, 110046',
   phone: '{{+91 00000 00000}}',
-  email: '{{hello@yourfirm.in}}',
+  email: 'carachnagupta19@gmail.com',
+  socials: [
+    { label: 'LinkedIn',href:'{https://www.linkedin.com/in/rachna-gupta-729419138/}', handle: 'rachna-gupta'},
+  ],
   hours: 'Mon to Sat, 10 am to 7 pm',
   responseTime: 'one working day',
 }
@@ -36,14 +39,14 @@ export const hero = {
   headline: ['Taxes, audits and', 'compliance handled', 'before the deadline'],
   subheadline:
     'Personal CA support for salaried professionals, founders and growing businesses. One accountable advisor for income tax, GST, audit and company filings.',
-  proof: 'Serving clients since {{year}} · {{000}}+ returns filed',
+  proof: 'Serving clients since 8+ yrs · 300+ returns filed every year',
 }
 
 export const stats = [
-  { value: '{{00}}+', label: 'Years in practice' },
-  { value: '{{000}}+', label: 'Active clients' },
-  { value: '{{0000}}+', label: 'Returns filed' },
-  { value: '{{00}}%', label: 'Filed before due date' },
+  { value: '8+', label: 'Years in practice' },
+  { value: '450+', label: 'Active clients' },
+  { value: '300+', label: 'Returns filed every year' },
+  { value: '105%', label: 'Filed before due date' },
 ]
 
 export const deadlines = [
@@ -91,17 +94,17 @@ export const tagline =
 
 export const steps = [
   {
-    title: 'Book a 30 minute call',
+    title: 'Book a 10 minute call',
     body: 'Tell us what you need. We review your situation and share a fixed quote within a day.',
   },
   {
     title: 'Share documents securely',
-    body: 'Upload Form 16, bank statements or invoices through a private link. A checklist tells you exactly what to send.',
+    body: 'Upload Form 16, statements or invoices through a private link. A checklist tells you exactly what to send.',
   },
   {
     title: 'We file and explain',
     body: 'You approve a draft, we file it, and you receive acknowledgements with a one page summary of what changed.',
-  },
+  },  
 ]
 
 export const testimonials = [
